@@ -1,0 +1,8 @@
+//
+// File created by:  irun
+// Do not modify this file
+
+s1::(23Jun2026:15:43:16):( ncverilog mux_test.v mux.v +access+r )
+s2::(23Jun2026:15:43:44):( ncverilog mux_test.v mux.v +access+r )
+s3::(23Jun2026:15:45:39):( ncverilog mux_test.v mux.v +access+r )
+s4::(23Jun2026:15:46:31):( ncverilog mux_test.v mux.v +access+r )

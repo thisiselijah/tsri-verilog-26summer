@@ -1,0 +1,44 @@
+ncverilog: 15.20-s039: (c) Copyright 1995-2017 Cadence Design Systems, Inc.
+TOOL:	ncverilog	15.20-s039: Started on Jun 23, 2026 at 15:46:31 CST
+ncverilog
+	mux_test.v
+	mux.v
+	+access+r
+Recompiling... reason: file './mux_test.v' is newer than expected.
+	expected: Tue Jun 23 23:25:34 2026
+	actual:   Tue Jun 23 23:26:25 2026
+file: mux_test.v
+	module worklib.mux_test:v
+		errors: 0, warnings: 0
+		Caching library 'worklib' ....... Done
+	Elaborating the design hierarchy:
+	Building instance overlay tables: .................... Done
+	Generating native compiled code:
+		worklib.mux_test:v <0x753dc7a7>
+			streams:   7, words:  8146
+	Building instance specific data structures.
+	Loading native compiled code:     .................... Done
+	Design hierarchy summary:
+		             Instances  Unique
+		Modules:             2       2
+		Primitives:          4       3
+		Registers:           3       3
+		Scalar wires:        3       -
+		Initial blocks:      3       3
+		Pseudo assignments:  3       3
+	Writing initial simulation snapshot: worklib.mux_test:v
+Loading snapshot worklib.mux_test:v .................... Done
+ncsim> source /cad/cadence/INCISIV/INCISIVE_15.20.039/tools/inca/files/ncsimrc
+ncsim> run
+                   0 a = 0 	 b = 0 	 sel = 0 	 out = 0
+                   5 a = 0 	 b = 0 	 sel = 1 	 out = 0
+                  10 a = 0 	 b = 1 	 sel = 0 	 out = 0
+                  15 a = 0 	 b = 1 	 sel = 1 	 out = 1
+                  20 a = 1 	 b = 0 	 sel = 0 	 out = 1
+                  25 a = 1 	 b = 0 	 sel = 1 	 out = 0
+                  30 a = 1 	 b = 1 	 sel = 0 	 out = 1
+                  35 a = 1 	 b = 1 	 sel = 1 	 out = 1
+Simulation complete via $finish(1) at time 40 NS + 0
+./mux_test.v:21 	#5 $finish;
+ncsim> exit
+TOOL:	ncverilog	15.20-s039: Exiting on Jun 23, 2026 at 15:46:32 CST  (total: 00:00:01)
