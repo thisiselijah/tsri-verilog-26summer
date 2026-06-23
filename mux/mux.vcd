@@ -1,0 +1,58 @@
+$date
+    Jun 22, 2026  16:01:54
+$end
+$version
+    TOOL:	ncsim	15.20-s039
+$end
+$timescale
+    1 ns
+$end
+
+$scope module mux_test $end
+$var reg       1 !    a  $end
+$var reg       1 "    b  $end
+$var reg       1 #    sel  $end
+$var wire      1 $    out  $end
+
+$scope module mux $end
+$var wire      1 $    out  $end
+$var wire      1 %    a  $end
+$var wire      1 &    b  $end
+$var wire      1 '    sel  $end
+$upscope $end
+
+$upscope $end
+
+$enddefinitions $end
+$dumpvars
+x!
+x"
+x#
+x$
+x%
+x&
+x'
+$end
+#10
+0!
+0"
+0#
+0'
+0&
+0%
+0$
+#20
+1!
+1%
+1$
+#30
+0!
+1#
+1'
+0%
+0$
+#40
+1"
+1&
+1$
+#50

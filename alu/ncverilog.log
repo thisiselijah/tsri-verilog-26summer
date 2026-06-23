@@ -1,0 +1,157 @@
+ncverilog: 15.20-s039: (c) Copyright 1995-2017 Cadence Design Systems, Inc.
+TOOL:	ncverilog	15.20-s039: Started on Jun 23, 2026 at 11:24:40 CST
+ncverilog
+	alu_test.v
+	alu.v
+	+access+r
+Recompiling... reason: file './alu.v' is newer than expected.
+	expected: Tue Jun 23 19:03:46 2026
+	actual:   Tue Jun 23 19:04:34 2026
+file: alu.v
+	module worklib.alu:v
+		errors: 0, warnings: 0
+		Caching library 'worklib' ....... Done
+	Elaborating the design hierarchy:
+	Building instance overlay tables: .................... Done
+	Generating native compiled code:
+		worklib.alu:v <0x08a9f035>
+			streams:   3, words:  1775
+	Building instance specific data structures.
+	Loading native compiled code:     .................... Done
+	Design hierarchy summary:
+		                 Instances  Unique
+		Modules:                 2       2
+		Registers:               9       9
+		Scalar wires:            3       -
+		Vectored wires:          6       -
+		Always blocks:           2       2
+		Initial blocks:          2       2
+		Cont. assignments:       3       3
+		Pseudo assignments:      4       4
+		Simulation timescale:  1ns
+	Writing initial simulation snapshot: worklib.alu_test:v
+Loading snapshot worklib.alu_test:v .................... Done
+ncsim> source /cad/cadence/INCISIV/INCISIVE_15.20.039/tools/inca/files/ncsimrc
+ncsim> run
+			            INPUTS                   EXPECTD OUTPUTS       REAL    OUTPUT  
+
+			  OPCODE   DATA IN    ACCUM IN  |  ALU OUT   ZERO BIT |  ALU OUT   ZERO BIT
+			  ------   --------   --------  |  --------  -------- |  --------  --------
+initial test, reset enable, alu_out = 00000000
+PASS ACCUM OPERATION:      000     11111010   00000000  |  00000000      1    |  00000000      1
+ADD OPERATION       :      001     11111101   11111101  |  11111010      0    |  11111010      0
+SUB OPERATION       :      010     00000010   00000110  |  00000100      0    |  00000100      0
+AND OPERATION       :      011     11111010   11111010  |  11111010      0    |  11111010      0
+XOR OPERATION       :      100     00000010   00000010  |  00000000      0    |  00000000      0
+ABS OPERATION       :      101     00000011   00000000  |  00000000      1    |  00000000      1
+NEG OPERATION       :      110     00000000   00000000  |  00000000      1    |  00000000      1
+PASS DATA OPERATION :      111     11111100   00000101  |  11111100      0    |  11111100      0
+UNKNOWN OPERATION   :      00x     11111100   00000101  |  00000000      0    |  00000000      0
+ADD OPERATION       :      001     11111100   00000000  |  11111100      1    |  11111100      1
+PASS ACCUM OPERATION:      000     11111101   11111111  |  11111111      0    |  11111111      0
+ADD OPERATION       :      001     11111011   00000001  |  11111100      0    |  11111100      0
+SUB OPERATION       :      010     00000001   11111010  |  11111001      0    |  11111001      0
+AND OPERATION       :      011     11111011   00000100  |  00000000      0    |  00000000      0
+XOR OPERATION       :      100     11111010   11111010  |  00000000      0    |  00000000      0
+ABS OPERATION       :      101     11111101   00000100  |  00000100      0    |  00000100      0
+NEG OPERATION       :      110     11111110   11111100  |  00000100      0    |  00000100      0
+PASS DATA OPERATION :      111     00000001   11111010  |  00000001      0    |  00000001      0
+UNKNOWN OPERATION   :      00x     00000001   11111010  |  00000000      0    |  00000000      0
+ADD OPERATION       :      001     00000001   00000000  |  00000001      1    |  00000001      1
+PASS ACCUM OPERATION:      000     00000010   11111100  |  11111100      0    |  11111100      0
+ADD OPERATION       :      001     11111010   00000001  |  11111011      0    |  11111011      0
+SUB OPERATION       :      010     11111011   11111100  |  00000001      0    |  00000001      0
+AND OPERATION       :      011     11111100   11111010  |  11111000      0    |  11111000      0
+XOR OPERATION       :      100     11111110   00000100  |  11111010      0    |  11111010      0
+ABS OPERATION       :      101     00000000   00000000  |  00000000      1    |  00000000      1
+NEG OPERATION       :      110     11111100   00000001  |  11111111      0    |  11111111      0
+PASS DATA OPERATION :      111     00000011   00000110  |  00000011      0    |  00000011      0
+UNKNOWN OPERATION   :      00x     00000011   00000110  |  00000000      0    |  00000000      0
+ADD OPERATION       :      001     00000011   00000000  |  00000011      1    |  00000011      1
+PASS ACCUM OPERATION:      000     00000000   11111101  |  11111101      0    |  11111101      0
+ADD OPERATION       :      001     00000001   00000100  |  00000101      0    |  00000101      0
+SUB OPERATION       :      010     11111010   00000001  |  00000111      0    |  00000111      0
+AND OPERATION       :      011     11111110   00000101  |  00000100      0    |  00000100      0
+XOR OPERATION       :      100     00000010   00000000  |  00000010      1    |  00000010      1
+ABS OPERATION       :      101     00000001   00000001  |  00000001      0    |  00000001      0
+NEG OPERATION       :      110     00000100   11111101  |  00000011      0    |  00000011      0
+PASS DATA OPERATION :      111     11111101   11111100  |  11111101      0    |  11111101      0
+UNKNOWN OPERATION   :      00x     11111101   11111100  |  00000000      0    |  00000000      0
+ADD OPERATION       :      001     11111101   00000000  |  11111101      1    |  11111101      1
+PASS ACCUM OPERATION:      000     00000100   00000101  |  00000101      0    |  00000101      0
+ADD OPERATION       :      001     00000010   11111100  |  11111110      0    |  11111110      0
+SUB OPERATION       :      010     00000110   11111011  |  11110101      0    |  11110101      0
+AND OPERATION       :      011     00000110   00000001  |  00000000      0    |  00000000      0
+XOR OPERATION       :      100     00000110   00000000  |  00000110      1    |  00000110      1
+ABS OPERATION       :      101     00000011   00000100  |  00000100      0    |  00000100      0
+NEG OPERATION       :      110     11111011   00000110  |  11111010      0    |  11111010      0
+PASS DATA OPERATION :      111     11111110   11111111  |  11111110      0    |  11111110      0
+UNKNOWN OPERATION   :      00x     11111110   11111111  |  00000000      0    |  00000000      0
+ADD OPERATION       :      001     11111110   00000000  |  11111110      1    |  11111110      1
+PASS ACCUM OPERATION:      000     00000001   11111111  |  11111111      0    |  11111111      0
+ADD OPERATION       :      001     11111110   11111101  |  11111011      0    |  11111011      0
+SUB OPERATION       :      010     11111111   00000000  |  00000001      1    |  00000001      1
+AND OPERATION       :      011     00000011   00000011  |  00000011      0    |  00000011      0
+XOR OPERATION       :      100     00000001   11111101  |  11111100      0    |  11111100      0
+ABS OPERATION       :      101     00000100   11111110  |  00000010      0    |  00000010      0
+NEG OPERATION       :      110     11111010   00000011  |  11111101      0    |  11111101      0
+PASS DATA OPERATION :      111     00000001   00000011  |  00000001      0    |  00000001      0
+UNKNOWN OPERATION   :      00x     00000001   00000011  |  00000000      0    |  00000000      0
+ADD OPERATION       :      001     00000001   00000000  |  00000001      1    |  00000001      1
+PASS ACCUM OPERATION:      000     11111101   00000010  |  00000010      0    |  00000010      0
+ADD OPERATION       :      001     11111111   00000010  |  00000001      0    |  00000001      0
+SUB OPERATION       :      010     00000001   00000100  |  00000011      0    |  00000011      0
+AND OPERATION       :      011     00000011   11111110  |  00000010      0    |  00000010      0
+XOR OPERATION       :      100     11111100   00000011  |  11111111      0    |  11111111      0
+ABS OPERATION       :      101     11111111   11111100  |  00000100      0    |  00000100      0
+NEG OPERATION       :      110     00000000   00000001  |  11111111      0    |  11111111      0
+PASS DATA OPERATION :      111     11111010   00000100  |  11111010      0    |  11111010      0
+UNKNOWN OPERATION   :      00x     11111010   00000100  |  00000000      0    |  00000000      0
+ADD OPERATION       :      001     11111010   00000000  |  11111010      1    |  11111010      1
+PASS ACCUM OPERATION:      000     11111100   11111100  |  11111100      0    |  11111100      0
+ADD OPERATION       :      001     00000101   11111111  |  00000100      0    |  00000100      0
+SUB OPERATION       :      010     11111011   00000010  |  00000111      0    |  00000111      0
+AND OPERATION       :      011     00000110   11111100  |  00000100      0    |  00000100      0
+XOR OPERATION       :      100     11111110   00000001  |  11111111      0    |  11111111      0
+ABS OPERATION       :      101     11111110   11111111  |  00000001      0    |  00000001      0
+NEG OPERATION       :      110     11111011   00000000  |  00000000      1    |  00000000      1
+PASS DATA OPERATION :      111     00000010   00000000  |  00000010      1    |  00000010      1
+UNKNOWN OPERATION   :      00x     00000010   00000000  |  00000000      1    |  00000000      1
+ADD OPERATION       :      001     00000010   00000000  |  00000010      1    |  00000010      1
+PASS ACCUM OPERATION:      000     00000110   11111011  |  11111011      0    |  11111011      0
+ADD OPERATION       :      001     00000000   00000101  |  00000101      0    |  00000101      0
+SUB OPERATION       :      010     00000000   00000100  |  00000100      0    |  00000100      0
+AND OPERATION       :      011     11111100   11111110  |  11111100      0    |  11111100      0
+XOR OPERATION       :      100     00000011   00000110  |  00000101      0    |  00000101      0
+ABS OPERATION       :      101     11111101   11111010  |  00000110      0    |  00000110      0
+NEG OPERATION       :      110     11111101   00000011  |  11111101      0    |  11111101      0
+PASS DATA OPERATION :      111     11111100   00000101  |  11111100      0    |  11111100      0
+UNKNOWN OPERATION   :      00x     11111100   00000101  |  00000000      0    |  00000000      0
+ADD OPERATION       :      001     11111100   00000000  |  11111100      1    |  11111100      1
+PASS ACCUM OPERATION:      000     00000001   00000000  |  00000000      1    |  00000000      1
+ADD OPERATION       :      001     11111100   11111110  |  11111010      0    |  11111010      0
+SUB OPERATION       :      010     00000000   00000110  |  00000110      0    |  00000110      0
+AND OPERATION       :      011     11111101   00000010  |  00000000      0    |  00000000      0
+XOR OPERATION       :      100     00000110   11111111  |  11111001      0    |  11111001      0
+ABS OPERATION       :      101     00000011   00000010  |  00000010      0    |  00000010      0
+NEG OPERATION       :      110     00000100   11111101  |  00000011      0    |  00000011      0
+PASS DATA OPERATION :      111     00000110   00000010  |  00000110      0    |  00000110      0
+UNKNOWN OPERATION   :      00x     00000110   00000010  |  00000000      0    |  00000000      0
+ADD OPERATION       :      001     00000110   00000000  |  00000110      1    |  00000110      1
+PASS ACCUM OPERATION:      000     00000000   00000000  |  00000000      1    |  00000000      1
+ADD OPERATION       :      001     11111110   00000000  |  11111110      1    |  11111110      1
+SUB OPERATION       :      010     00000000   00000000  |  00000000      1    |  00000000      1
+AND OPERATION       :      011     00000000   11111110  |  00000000      0    |  00000000      0
+XOR OPERATION       :      100     00000110   11111100  |  11111010      0    |  11111010      0
+ABS OPERATION       :      101     00000101   11111110  |  00000010      0    |  00000010      0
+NEG OPERATION       :      110     11111010   11111111  |  00000001      0    |  00000001      0
+PASS DATA OPERATION :      111     00000000   00000100  |  00000000      0    |  00000000      0
+UNKNOWN OPERATION   :      00x     00000000   00000100  |  00000000      0    |  00000000      0
+ADD OPERATION       :      001     00000000   00000000  |  00000000      1    |  00000000      1
+
+No errors were found!
+
+Simulation complete via $finish(1) at time 2255 NS + 0
+./alu_test.v:99       $finish;
+ncsim> exit
+TOOL:	ncverilog	15.20-s039: Exiting on Jun 23, 2026 at 11:24:41 CST  (total: 00:00:01)

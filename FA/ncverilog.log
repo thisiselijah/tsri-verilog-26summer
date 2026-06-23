@@ -1,0 +1,21 @@
+ncverilog: 15.20-s039: (c) Copyright 1995-2017 Cadence Design Systems, Inc.
+TOOL:	ncverilog	15.20-s039: Started on Jun 22, 2026 at 11:41:57 CST
+ncverilog
+	fa_test.v
+	fa.v
+	ha.v
+	+access+r
+Loading snapshot worklib.fa_test:v .................... Done
+ncsim> source /cad/cadence/INCISIV/INCISIVE_15.20.039/tools/inca/files/ncsimrc
+ncsim> run
+
+
+***********************
+function test pass !!
+***********************
+
+
+Simulation complete via $finish(1) at time 66 NS + 0
+./fa_test.v:83 		$finish;
+ncsim> exit
+TOOL:	ncverilog	15.20-s039: Exiting on Jun 22, 2026 at 11:41:59 CST  (total: 00:00:02)

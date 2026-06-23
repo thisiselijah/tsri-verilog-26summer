@@ -1,0 +1,1 @@
+testbench.v SDAM.v +access+r
