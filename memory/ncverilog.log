@@ -1,18 +1,19 @@
 ncverilog: 15.20-s039: (c) Copyright 1995-2017 Cadence Design Systems, Inc.
-TOOL:	ncverilog	15.20-s039: Started on Jun 24, 2026 at 10:27:15 CST
+TOOL:	ncverilog	15.20-s039: Started on Jun 24, 2026 at 11:53:52 CST
 ncverilog
-	mem_test_a.v
+	mem_test_b.v
 	mem.v
 	+access+r
-file: mem.v
-	module worklib.mem:v
+Recompiling... reason: file './mem_test_a.v' is newer than expected.
+	expected: Mon Jun 20 15:16:27 2022
+	actual:   Wed Jun 24 19:33:28 2026
+file: mem_test_b.v
+	module worklib.memtest:v
 		errors: 0, warnings: 0
 		Caching library 'worklib' ....... Done
 	Elaborating the design hierarchy:
 	Building instance overlay tables: .................... Done
 	Generating native compiled code:
-		worklib.mem:v <0x2d2c8163>
-			streams:   2, words:   513
 		worklib.memtest:v <0x23f5eb53>
 			streams:   6, words:  9051
 	Building instance specific data structures.
@@ -45,6 +46,6 @@ ncsim> run
    Completed Memory Tests With 0 Errors!
 
 Simulation complete via $finish(1) at time 173 NS + 0
-./mem_test_a.v:92       $finish;
+./mem_test_b.v:90       $finish;
 ncsim> exit
-TOOL:	ncverilog	15.20-s039: Exiting on Jun 24, 2026 at 10:27:16 CST  (total: 00:00:01)
+TOOL:	ncverilog	15.20-s039: Exiting on Jun 24, 2026 at 11:53:53 CST  (total: 00:00:01)

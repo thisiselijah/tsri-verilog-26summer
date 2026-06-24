@@ -12,6 +12,9 @@ module memtest;
   reg  [7:0] expected;
   integer    error_cnt;
 
+	reg [7:0] data_reg;
+	assign data = (!read) ? data_reg : 8'bz;
+
   mem m1(data,addr,read,write);
 
   task write_val;
@@ -41,7 +44,7 @@ module memtest;
       $timeformat(-9, 1, " ns", 9);  //display time in nanoseconds
 
 // Initialize all variables
-      data = 8'h0;                
+      data_reg = 8'h0;                
       error_cnt = 0; write = 0; read = 0; addr = 0;
 
 // Initialize mem to all zeroes
@@ -64,12 +67,12 @@ module memtest;
       $display("\n   Setting all memory cells to alternating patterns...%t",
 		$stime);
       #10 addr = 0;
-      data = 8'hAA;           	     // Set even locations in memory to 10101010
+      data_reg = 8'hAA;           	     // Set even locations in memory to 10101010
       repeat (32)
       begin
 	write_val;
 	addr = addr + 1;	     // Step through all 32 memory locations
-	data = ~data;    	     // Set odd locations to 01010101
+	data_reg = ~data_reg;    	     // Set odd locations to 01010101
       end
 
 // Read back alternating patterns from five consecutive memory locations
