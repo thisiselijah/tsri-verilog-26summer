@@ -1,0 +1,26 @@
+# Cadence / NC-Verilog simulation files
+INCA_libs/
+ncverilog.log
+ncverilog.history
+
+# Waveform files
+*.vcd
+*.fsdb
+
+# Verdi / SpringSoft / Synopsys tools
+nWaveLog/
+vfastLog/
+novas.conf
+novas.rc
+
+# Verilator / general compiler build artifacts
+build/
+obj_dir/
+*.o
+*.d
+*.a
+
+# Editor swap and temp files
+*~
+.*.swp
+.DS_Store

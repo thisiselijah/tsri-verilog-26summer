@@ -1,3 +1,0 @@
-Command Line: /cad/synopsys/verdi/cur/platform/LINUXAMD64/bin/vfast -silent -del . -o /home/train/tsri08/vloglab/mux_test/mux.vcd.fsdb -ft verilog /home/train/tsri08/vloglab/mux_test/mux.vcd
-uname(Linux TN8F-Trsvr01 3.10.0-1160.118.1.el7.x86_64 #1 SMP Wed Apr 24 16:01:50 UTC 2024 x86_64)
-au time 0.048851 0.001095 0.006524 delta 27811840 27811840 total 205369344 205369344
